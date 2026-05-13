@@ -106,7 +106,7 @@ Este proyecto analiza el recorrido del usuario desde su primera visita hasta la 
 `SQL` `Data Analysis` `Conversion Funnel`
 
 ---
-<img width="800" height="1421" alt="image" src="https://github.com/user-attachments/assets/a6ea1cae-ed3d-4d42-8283-f5b7bcaef28b" />
+<img width="800" height="1424" alt="image" src="https://github.com/user-attachments/assets/b3301ba3-3a8c-4b3e-b576-d4e7d39ce112" />
 
 
 ---
